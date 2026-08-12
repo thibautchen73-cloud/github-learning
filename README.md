@@ -1,11 +1,16 @@
 # GitHub Learning
 
-My first GitHub project.
+Learning Git and GitHub.
 
-## Description
+## What I learned
 
-This repository is created to learn Git and GitHub.
+- Git repository
+- Commit
+- Push
+- Branch
+- Merge
+- Pull Request
 
-## Author
+## Goal
 
-Thibaut Chen
+Learn open source development.
