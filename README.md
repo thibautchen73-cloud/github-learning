@@ -2,10 +2,10 @@
 
 My first GitHub project.
 
-## Files
+## Description
 
-- hello.py: my first Python program
+This repository is created to learn Git and GitHub.
 
-## Purpose
+## Author
 
-Learning Git and GitHub.
+Thibaut Chen
